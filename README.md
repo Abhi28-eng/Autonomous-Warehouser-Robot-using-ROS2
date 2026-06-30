@@ -17,6 +17,7 @@ Terminal 1:
 source /opt/ros/humble/setup.bash 
 source ~/obstacle_ws/install/setup.bash 
 ros2 launch autonomous_robot robot.launch.py 
+
 Terminal 2: 
 source /opt/ros/humble/setup.bash 
 source ~/obstacle_ws/install/setup.bash 
